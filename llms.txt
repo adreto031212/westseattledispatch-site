@@ -4,6 +4,9 @@
 
 ## Key pages
 - [This week in West Seattle](https://www.westseattledispatch.com/this-week/): the dated items for the current week, updated every Thursday
+- [West Seattle road closures this week](https://www.westseattledispatch.com/road-closures/): planned road, lane, ramp and transit closures, each with its agency notice
+- [Things to do in West Seattle this weekend](https://www.westseattledispatch.com/this-weekend/): Friday to Sunday, dated and linked to each organizer
+- [What's being built in West Seattle](https://www.westseattledispatch.com/whats-being-built/): land-use applications, hearings and comment deadlines by street and file number
 - [West Seattle news](https://www.westseattledispatch.com/news/): every story, newest first
 - [Reader asked](https://www.westseattledispatch.com/asked/): readers' questions answered from the public record
 - [Standards](https://www.westseattledispatch.com/standards/): publisher, sources, sponsors, corrections
